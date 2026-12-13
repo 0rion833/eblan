@@ -1,0 +1,15 @@
+{
+  "name": "relay-node-4f7a",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "webhook:set": "node scripts/set-webhook.mjs set",
+    "webhook:info": "node scripts/set-webhook.mjs info",
+    "webhook:delete": "node scripts/set-webhook.mjs delete"
+  }
+}
