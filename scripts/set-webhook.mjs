@@ -50,7 +50,7 @@ if (!publicUrl) {
 const result = await api('setWebhook', {
   url: `${publicUrl}/api/webhook`,
   secret_token: secret || undefined,
-  allowed_updates: ['message', 'edited_message'],
+  allowed_updates: ['message'],
   drop_pending_updates: true,
   max_connections: 40,
 });
